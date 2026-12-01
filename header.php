@@ -40,7 +40,8 @@
 <?php endif; ?>
 
 <!--jquery-->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="<?php echo get_template_directory_uri(); ?>/common/js/jquery-4.0.0.js"></script>
+<script src="<?php echo get_template_directory_uri(); ?>/common/js/jquery4-compat.js"></script>
 
 <!--googlefontcode Roboto -->
 <link rel="preconnect" href="https://fonts.googleapis.com">

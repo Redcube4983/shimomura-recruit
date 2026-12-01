@@ -53,7 +53,10 @@
   <script src="<?php echo get_template_directory_uri(); ?>/js/yubinbango.js" charset="UTF-8"></script>
   <script src="<?php echo get_template_directory_uri(); ?>/common/js/form.js" charset="UTF-8"></script>
   <script>
-  document.querySelector('.mw_wp_form_input form').classList.add('h-adr');
+  var inputForm = document.querySelector('.mw_wp_form_input form');
+  if (inputForm) {
+    inputForm.classList.add('h-adr');
+  }
   jQuery(function($) {
     // フォーム全体を監視
     $('.mw_wp_form form').on('submit', function(e) {
@@ -120,10 +123,10 @@
                 e.stopImmediatePropagation();
                 
                 // 2. エラーメッセージを表示
-                if ($('#js-mail-error').length === 0) {
-                    $form.find('input[name="mail2"]').after('<div id="js-mail-error" class="error">「メールアドレス」が一致しません。正しく入力してください。</div>');
+                if ($('#js-mail2-error').length === 0) {
+                    $form.find('input[name="mail2"]').after('<div id="js-mail2-error" class="error">「メールアドレス」が一致しません。正しく入力してください。</div>');
                 } else {
-                    $('#js-mail-error').show();
+                    $('#js-mail2-error').show();
                 }
 
                 // --- 追加：入力欄までスクロール ---
@@ -144,7 +147,7 @@
         }
         
         // 一致している場合はエラーを消して送信を許可
-        $('#js-mail-error').hide();
+        $('#js-mail2-error').hide();
       });
     });
   </script>

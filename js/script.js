@@ -68,6 +68,7 @@ $(function(){
 
 
 $(document).ready(function() {
+	if (!$('.fixedtrigger').length) return; // .fixedtrigger が無いページ（トップ以外）ではエラーになるため処理しない
 	var height = $('.fixedtrigger').offset().top - 150;
 	$(window).on("scroll", function() {
 	  if ($(this).scrollTop() > height ) {
@@ -80,6 +81,7 @@ $(document).ready(function() {
 
 
 $(document).ready(function() {
+	if (!$('.fixedtrigger').length) return; // .fixedtrigger が無いページ（トップ以外）ではエラーになるため処理しない
 	var height = $('.fixedtrigger').offset().top;
 	$(window).on("scroll", function() {
 	  if ($(this).scrollTop() > height ) {
@@ -91,6 +93,7 @@ $(document).ready(function() {
 });
 
 $(document).ready(function() {
+	if (!$('.fixedtrigger').length) return; // .fixedtrigger が無いページ（トップ以外）ではエラーになるため処理しない
 	var height = $('.fixedtrigger').offset().top;
 	$(window).on("scroll", function() {
 	  if ($(this).scrollTop() > height ) {
@@ -103,6 +106,7 @@ $(document).ready(function() {
 
 /*
 $(document).ready(function() {
+	if (!$('.fixedtrigger').length) return; // .fixedtrigger が無いページ（トップ以外）ではエラーになるため処理しない
 	var height = $('.fixedtrigger').offset().top - 150;
 	$(window).on("scroll", function() {
 	  if ($(this).scrollTop() > height ) {
@@ -119,6 +123,7 @@ $(document).ready(function() {
 
 /*
 $(document).ready(function() {
+	if (!$('.fixedtrigger').length) return; // .fixedtrigger が無いページ（トップ以外）ではエラーになるため処理しない
 	var height = $('.fixedtrigger').offset().top + 150;
 	$(window).on("scroll", function() {
 	  if ($(this).scrollTop() > height ) {
@@ -132,6 +137,7 @@ $(document).ready(function() {
 
 /*
 $(document).ready(function() {
+	if (!$('.fixedtrigger').length) return; // .fixedtrigger が無いページ（トップ以外）ではエラーになるため処理しない
 	var height = $('.fixedtrigger').offset().top - 200;
 	$(window).on("scroll", function() {
 	  if ($(this).scrollTop() > height ) {
